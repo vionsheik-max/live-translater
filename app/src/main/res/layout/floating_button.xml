@@ -8,8 +8,8 @@
         android:layout_width="24dp"
         android:layout_height="24dp"
         android:layout_gravity="center"
-        android:src="@drawable/ic_translate"
-        android:tint="@color/white"/>
+        android:src="@mipmap/ic_translate"
+        android:tint="@android:color/white"/>
 
     <com.google.android.material.floatingbutton.FloatingActionButton
         android:id="@+id/fab_main"
@@ -19,7 +19,7 @@
         android:backgroundTint="@color/primary"
         android:clickable="true"
         android:focusable="true"
-        android:icon="@drawable/ic_translate"
+        android:icon="@mipmap/ic_translate"
         android:scaleType="centerCrop"/>
 
 </FrameLayout>
