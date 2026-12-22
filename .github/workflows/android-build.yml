@@ -11,11 +11,6 @@ jobs:
   build-apk:
     runs-on: ubuntu-latest
 
-    env:
-      ANDROID_SDK_ROOT: ${{ env.ANDROID_SDK_ROOT }}
-      ANDROID_NDK_ROOT: ${{ env.ANDROID_NDK_ROOT }}
-      ORG_GRADLE_PROJECT_apiLevel: 24
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,18 +21,15 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Accept Android SDK licenses
-        run: |
-          yes | $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --licenses
-        env:
-          ANDROID_SDK_ROOT: ${{ env.ANDROID_SDK_ROOT }}
-
       - name: Set up Android SDK
-        uses: actions/setup-android@v3
+        uses: android-actions/setup-android@v4
         with:
-          api-level: 34
-          ndk-version: 25.1.8937393
-          platform-level: 34
+          packages: 'platforms;android-34 build-tools;34.0.0'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.0.2'
 
       - name: Cache Gradle wrapper
         uses: actions/cache@v4
@@ -56,8 +48,7 @@ jobs:
 
       - name: Build Debug APK
         run: |
-          chmod +x gradlew
-          ./gradlew :app:assembleDebug --no-daemon --rerun-tasks
+          gradle :app:assembleDebug --no-daemon --rerun-tasks
 
       - name: Upload APK as artifact
         uses: actions/upload-artifact@v4
