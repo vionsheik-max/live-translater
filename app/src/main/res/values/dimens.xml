@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default dimensions -->
+    <dimen name="padding_16">16dp</dimen>
+    <dimen name="padding_8">8dp</dimen>
+    <dimen name="padding_4">4dp</dimen>
+    <dimen name="padding_2">2dp</dimen>
+
+    <!-- Button dimensions -->
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_width_min">88dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_display_small">32sp</dimen>
+    <dimen name="text_body_large">16sp</dimen>
+    <dimen name="text_body_medium">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+
+    <!-- Floating button -->
+    <dimen name="fab_size">56dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+
+    <!-- Glassmorphism -->
+    <dimen name="glass_corner_radius">12dp</dimen>
+    <dimen name="glass_elevation">4dp</dimen>
+
+    <!-- Screen capture -->
+    <dimen name="capture_margin">10dp</dimen>
+</resources>

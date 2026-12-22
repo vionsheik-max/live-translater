@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_enable_translate">true</bool>
+    <bool name="config_enable_ocr">true</bool>
+    <bool name="config_show_floating_button">true</bool>
+    <bool name="config_debug_mode">false</bool>
+</resources>
