@@ -2,7 +2,7 @@
 <resources>
 
     <!-- Base application theme. -->
-    <style name="Theme.LiveTranslator" parent="Theme.Material.DayNoActionBar">
+    <style name="Theme.LiveTranslator" parent="@android:style/Theme.Material.NoActionBar">
         <!-- Primary brand color. -->
         <item name="colorPrimary">#0A0E17</item>
         <item name="colorPrimaryContainer">#1A1F2E</item>
@@ -19,10 +19,10 @@
     </style>
 
     <!-- Dialog theme -->
-    <style name="DialogTheme" parent="Theme.Material.Light.Dialog">
+    <style name="DialogTheme" parent="@android:style/Theme.Material.Light.Dialog">
         <item name="colorPrimary">#0A0E17</item>
         <item name="colorOnPrimary">#FFFFFF</item>
-        <item name="background">#1A1F2E</item>
+        <item name="background">@color/onSecondaryContainer</item>
         <item name="colorOnBackground">#E8E8E8</item>
     </style>
 
